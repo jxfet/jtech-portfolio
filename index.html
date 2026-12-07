@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J Tech Studios | Software Development</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">
+            <!-- REPLACE WITH YOUR LOGO IMAGE LATER -->
+            <h2>J Tech <span>Studios</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact" class="btn-nav">Hire Me</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>No glitches.<br><span class="highlight">Just growth.</span></h1>
+            <p>I build software that works. Web, mobile, and database solutions from Windhoek, Namibia to the world.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#contact" class="btn secondary">Let's Talk</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>I'm <strong>Jafet Nandjembo</strong>, a final-year Computer Science student at NUST and the founder of J Tech Studios. I started freelancing to solve real problems for real clients, and I've been building ever since.</p>
+            <p>I speak English, Oshiwambo, and Afrikaans. Whether you're a small business that needs a website or a company that needs a custom system, I bring energy, adaptability, and a builder's mindset to every project.</p>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section bg-light">
+        <h2 class="section-title">What I Do</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Responsive websites and web applications built with HTML5, CSS, JavaScript, and PHP.</p>
+            </div>
+            <div class="card">
+                <h3>Mobile Apps</h3>
+                <p>Cross-platform mobile applications designed for seamless user experiences using Dart.</p>
+            </div>
+            <div class="card">
+                <h3>Databases</h3>
+                <p>Robust database design and backend systems using MySQL, Python, and Java.</p>
+            </div>
+            <div class="card">
+                <h3>QA & Testing</h3>
+                <p>Software testing, bug identification, and quality assurance to ensure your system works flawlessly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Recent Work</h2>
+        <div class="grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img" style="background-color: #ddd;"></div> <!-- REPLACE WITH IMAGE -->
+                <div class="project-info">
+                    <h3>Muhoko Innovative Studio</h3>
+                    <p>Assisted in designing responsive websites and web-based applications for client projects. Conducted QA testing.</p>
+                    <span class="tag">Web Development</span> <span class="tag">QA</span>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img" style="background-color: #ccc;"></div> <!-- REPLACE WITH IMAGE -->
+                <div class="project-info">
+                    <h3>Freelance Client Project</h3>
+                    <p>Built a custom database-driven system for a local SME to manage bookings and customer records.</p>
+                    <span class="tag">Database</span> <span class="tag">MySQL</span>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img" style="background-color: #bbb;"></div> <!-- REPLACE WITH IMAGE -->
+                <div class="project-info">
+                    <h3>Personal Portfolio</h3>
+                    <p>Designed and developed this portfolio site from scratch to showcase my skills and projects.</p>
+                    <span class="tag">HTML/CSS</span> <span class="tag">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section bg-dark">
+        <h2 class="section-title text-white">Let's Build Something.</h2>
+        <p class="text-center text-white">Have a project in mind? Send me a message and let's talk.</p>
+        
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <button type="submit" class="btn primary">Send Message</button>
+        </form>
+        
+        <div class="contact-info">
+            <p>📩 jafet.nandjembo@outlook.com</p>
+            <p>📞 +264 85 8153631</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 J Tech Studios. No glitches. Just growth.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
